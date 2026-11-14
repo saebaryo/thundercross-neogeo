@@ -28,7 +28,7 @@ contains any data from the original game. The graphics, sprites and sound in
 your cartridge are converted from the ROM files you supply. No Neo Geo BIOS or
 other SNK software is included either.
 
-The port has been tested with MAME 0.288, the MiSTer FPGA Neo Geo core and a
+The port has been tested with MAME 0.289, the MiSTer FPGA Neo Geo core and a
 real Neo Geo AES with NeoSD. The Darksoft folder has been checked on the MiSTer
 core but not on a real Darksoft cartridge.
 
