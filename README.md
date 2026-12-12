@@ -15,10 +15,10 @@ converts them in your browser and gives you a single zip containing:
 
 - `ThunderCross.neo` — the whole cartridge in one file, for flash cartridges
   such as NeoSD and for the MiSTer FPGA Neo Geo core
-- the cartridge for MAME with its software list, plus a batch file that starts
-  the game
 - a folder for the Darksoft multi cartridge, which the MiSTer FPGA Neo Geo core
   can run too
+- the cartridge for MAME with its software list, plus a batch file that starts
+  the game
 
 Your ROMs are never uploaded — the conversion runs entirely on your own
 machine. You can even save the page and open it offline; it works the same.
@@ -28,9 +28,9 @@ contains any data from the original game. The graphics, sprites and sound in
 your cartridge are converted from the ROM files you supply. No Neo Geo BIOS or
 other SNK software is included either.
 
-The port has been tested with MAME 0.289, the MiSTer FPGA Neo Geo core and a
-real Neo Geo AES with NeoSD. The Darksoft folder has been checked on the MiSTer
-core but not on a real Darksoft cartridge.
+The port has been tested on a real Neo Geo AES with NeoSD, on the MiSTer FPGA
+Neo Geo core and with MAME 0.289. The Darksoft folder has been checked on the
+MiSTer core but not on a real Darksoft cartridge.
 
 ## Third-party code
 
